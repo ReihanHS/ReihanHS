@@ -92,7 +92,12 @@
 
 <h3 align="center"><img src="assets/rpg/h-achievements.svg" height="44" alt="Achievements"></h3>
 
-<img src="assets/rpg/achievements.svg" width="100%" alt="Achievements unlocked: PyCon Davao 2025, DevFest Davao 2025, Beadle Orientation SY 2025-26, Udemy certificates in Java, C Programming, Clean Code and Pre-Programming, first commit in 2020, games built, and games playable online.">
+<img src="assets/rpg/achievements.svg" width="100%" alt="Achievements unlocked: PyCon Davao 2025, DevFest Davao 2025, Beadle Orientation SY 2025-26, Udemy certificates in Java, C Programming, Clean Code and Pre-Programming, AWS Cloud Quest: Cloud Practitioner, first commit in 2020, games built, and games playable online.">
+
+<p align="center">
+  <a href="https://www.credly.com/badges/620459e6-9275-4f60-bc84-ed984cb219f6/public_url"><img src="assets/aws-cloud-quest-badge.png" width="150" alt="AWS Cloud Quest: Cloud Practitioner, Trained badge"></a>
+  <br><sub><b>Badge unlocked:</b> AWS Cloud Quest: Cloud Practitioner · <a href="https://www.credly.com/badges/620459e6-9275-4f60-bc84-ed984cb219f6/public_url">verify on Credly</a></sub>
+</p>
 
 <details>
 <summary><b>🎖️ Inspect the loot</b> <sub>(certificates, click to expand)</sub></summary>
@@ -118,6 +123,9 @@
 </a>
 <a href="https://udemy-certificate.s3.amazonaws.com/image/UC-f6b1e16f-b492-4140-a0d6-b0467b7a695b.jpg">
   <img src="https://github.com/ReihanHS/ReihanHS/raw/main/assets/preprogramming.jpg?raw=true" width="200" alt="Pre-Programming Udemy Certificate" />
+</a>
+<a href="https://github.com/ReihanHS/ReihanHS/blob/main/assets/aws-cloud-quest.pdf">
+  <img src="https://github.com/ReihanHS/ReihanHS/raw/main/assets/aws-cloud-quest.jpg?raw=true" width="200" alt="AWS Cloud Quest: Cloud Practitioner Completion Certificate" />
 </a>
 
 </details>

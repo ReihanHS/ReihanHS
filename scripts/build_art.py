@@ -538,15 +538,16 @@ def achievements(data):
         (S.SCROLL, 'C PROGRAMMING', 'CERTIFIED · UDEMY'),
         (S.SCROLL, 'CLEAN CODE', 'CERTIFIED · UDEMY'),
         (S.SCROLL, 'PRE-PROGRAMMING', 'CERTIFIED · UDEMY'),
+        (S.MEDAL, 'AWS CLOUD QUEST', 'CLOUD PRACTITIONER · TRAINED'),
         (S.MEDAL, 'FIRST COMMIT', f"{data['since']} · THE QUEST BEGINS"),
         (S.MEDAL, 'GAME DEVELOPER', f"{data['games']} GAMES BUILT"),
         (S.MEDAL, 'ARCADE OWNER', f"{data['online']} GAMES PLAYABLE ONLINE"),
     ]
     W = 420
     BW, BH, GX, GY = 196, 30, 10, 26
-    H = GY + 5 * (BH + 4) + 8
-    body, css = [window(0, 0, W, H)], []
     n = len(items)
+    H = GY + math.ceil(n / 2) * (BH + 4) + 8
+    body, css = [window(0, 0, W, H)], []
     star = text('★', 14, 11, P['gold'], 1)
     body.append(f'<g class="blink">{star}</g>' + text(f'{n}/{n} UNLOCKED', 22, 11, P['gold'], 1))
     css.append('.blink{animation:blink 1.4s steps(1,end) infinite}@keyframes blink{0%{opacity:1}50%{opacity:.2}}')
